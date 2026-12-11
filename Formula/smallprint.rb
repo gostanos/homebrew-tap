@@ -4,8 +4,8 @@
 class Smallprint < Formula
   desc "Lists the MCP servers and agent skills your agents run, and what changed"
   homepage "https://smallprint.dev"
-  url "https://registry.npmjs.org/smallprint/-/smallprint-1.6.0.tgz"
-  sha256 "fcec6d922818eb9004b9c20e440d9dd064319ad1bf859685a67eee8019bce45b"
+  url "https://registry.npmjs.org/smallprint/-/smallprint-1.6.1.tgz"
+  sha256 "cb7d8b660a43ae5d78684b98b95c9f79bb983f911b355a6039bd061ea077926f"
   license "MIT"
 
   depends_on "node"
